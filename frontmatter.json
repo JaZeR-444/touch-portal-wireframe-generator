@@ -42,8 +42,711 @@
           "title": "Categories",
           "name": "categories",
           "type": "categories"
+        },
+        {
+          "title": "Project Phase",
+          "name": "phase",
+          "type": "taxonomy",
+          "taxonomyId": "phases",
+          "singleValueAsString": true
+        },
+        {
+          "title": "Document Status",
+          "name": "status",
+          "type": "taxonomy",
+          "taxonomyId": "docStatus",
+          "singleValueAsString": true
         }
       ]
+    }
+  ],
+  "frontMatter.taxonomy.customTaxonomy": [
+    {
+      "id": "phases",
+      "options": [
+        "Phase 0: Documentation Scaffold",
+        "Phase 1: Project Setup",
+        "Phase 2: Types & Schema",
+        "Phase 3: Static Canvas",
+        "Phase 4: Editable Sections",
+        "Phase 5: Themes & Persistence",
+        "Phase 6: Export System",
+        "Phase 7: Usability Polish",
+        "Phase 8: Template Library"
+      ]
+    },
+    {
+      "id": "docStatus",
+      "options": [
+        "Draft",
+        "Active / Living",
+        "Completed / Frozen",
+        "Review Required"
+      ]
+    }
+  ],
+  "frontMatter.data.types": [
+    {
+      "id": "CanvasConfig",
+      "schema": {
+        "title": "Canvas Config",
+        "type": "object",
+        "required": [
+          "width",
+          "height",
+          "cols",
+          "rows",
+          "margin",
+          "gap",
+          "themeId",
+          "showGridLines"
+        ],
+        "properties": {
+          "width": {
+            "type": "number",
+            "title": "Width (px)"
+          },
+          "height": {
+            "type": "number",
+            "title": "Height (px)"
+          },
+          "cols": {
+            "type": "number",
+            "title": "Columns"
+          },
+          "rows": {
+            "type": "number",
+            "title": "Rows"
+          },
+          "margin": {
+            "type": "number",
+            "title": "Margin (px)"
+          },
+          "gap": {
+            "type": "number",
+            "title": "Gap (px)"
+          },
+          "themeId": {
+            "type": "string",
+            "title": "Theme ID"
+          },
+          "showGridLines": {
+            "type": "boolean",
+            "title": "Show Grid Lines"
+          },
+          "snapDivisor": {
+            "type": "number",
+            "title": "Snap Divisor (0=free, 1, 2, 4, 8)"
+          },
+          "bgImage": {
+            "type": "object",
+            "title": "Background Image",
+            "properties": {
+              "dataUrl": {
+                "type": "string",
+                "title": "Data URL"
+              },
+              "fit": {
+                "type": "string",
+                "title": "Fit",
+                "enum": [
+                  "cover",
+                  "contain",
+                  "fill"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "SectionItem",
+      "schema": {
+        "title": "Section",
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "col",
+          "row",
+          "colSpan",
+          "rowSpan"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Section ID"
+          },
+          "title": {
+            "type": "string",
+            "title": "Label"
+          },
+          "col": {
+            "type": "number",
+            "title": "Column"
+          },
+          "row": {
+            "type": "number",
+            "title": "Row"
+          },
+          "colSpan": {
+            "type": "number",
+            "title": "Column Span"
+          },
+          "rowSpan": {
+            "type": "number",
+            "title": "Row Span"
+          },
+          "color": {
+            "type": "string",
+            "title": "Accent Color (hex)"
+          },
+          "fillColor": {
+            "type": "string",
+            "title": "Fill Color (hex, overrides theme)"
+          },
+          "cornerRadius": {
+            "type": "number",
+            "title": "Corner Radius (px, default 12)"
+          },
+          "scrimOpacity": {
+            "type": "number",
+            "title": "Scrim Opacity (0–1, default 0.42)"
+          },
+          "icon": {
+            "type": "string",
+            "title": "Icon ID"
+          },
+          "image": {
+            "type": "object",
+            "title": "Background Image",
+            "properties": {
+              "dataUrl": {
+                "type": "string",
+                "title": "Data URL"
+              },
+              "fit": {
+                "type": "string",
+                "title": "Fit",
+                "enum": [
+                  "cover",
+                  "contain",
+                  "fill"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "SectionPreset",
+      "schema": {
+        "title": "Section Style Preset",
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Preset ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Preset Name"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "title": "Accent Color (hex)"
+          },
+          "fillColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "title": "Fill Color (hex)"
+          },
+          "cornerRadius": {
+            "type": "number",
+            "title": "Corner Radius (px)"
+          },
+          "scrimOpacity": {
+            "type": "number",
+            "title": "Scrim Opacity (0–1)"
+          },
+          "icon": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "title": "Icon ID"
+          }
+        }
+      }
+    },
+    {
+      "id": "WireframeLayout",
+      "schema": {
+        "title": "Wireframe Layout",
+        "type": "object",
+        "required": [
+          "config",
+          "sections"
+        ],
+        "properties": {
+          "meta": {
+            "type": "object",
+            "title": "Metadata",
+            "properties": {
+              "name": {
+                "type": "string",
+                "title": "Layout Name"
+              },
+              "description": {
+                "type": "string",
+                "title": "Description"
+              },
+              "version": {
+                "type": "string",
+                "title": "Version"
+              },
+              "createdAt": {
+                "type": "string",
+                "title": "Created At"
+              },
+              "phase": {
+                "type": "string",
+                "title": "Phase"
+              }
+            }
+          },
+          "config": {
+            "type": "object",
+            "title": "Canvas Config",
+            "properties": {
+              "width": {
+                "type": "number"
+              },
+              "height": {
+                "type": "number"
+              },
+              "cols": {
+                "type": "number"
+              },
+              "rows": {
+                "type": "number"
+              },
+              "margin": {
+                "type": "number"
+              },
+              "gap": {
+                "type": "number"
+              },
+              "themeId": {
+                "type": "string"
+              },
+              "showGridLines": {
+                "type": "boolean"
+              },
+              "snapDivisor": {
+                "type": "number"
+              }
+            }
+          },
+          "sections": {
+            "type": "array",
+            "title": "Sections",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "col": {
+                  "type": "number"
+                },
+                "row": {
+                  "type": "number"
+                },
+                "colSpan": {
+                  "type": "number"
+                },
+                "rowSpan": {
+                  "type": "number"
+                },
+                "color": {
+                  "type": "string"
+                },
+                "fillColor": {
+                  "type": "string"
+                },
+                "cornerRadius": {
+                  "type": "number"
+                },
+                "scrimOpacity": {
+                  "type": "number"
+                },
+                "icon": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "Template",
+      "schema": {
+        "title": "Layout Template",
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "config",
+          "sections"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Template ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "tags": {
+            "type": "array",
+            "title": "Tags",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object",
+            "title": "Canvas Config",
+            "required": [
+              "width",
+              "height",
+              "cols",
+              "rows",
+              "margin",
+              "gap",
+              "themeId",
+              "showGridLines"
+            ],
+            "properties": {
+              "width": {
+                "type": "number",
+                "title": "Width (px)"
+              },
+              "height": {
+                "type": "number",
+                "title": "Height (px)"
+              },
+              "cols": {
+                "type": "number",
+                "title": "Columns"
+              },
+              "rows": {
+                "type": "number",
+                "title": "Rows"
+              },
+              "margin": {
+                "type": "number",
+                "title": "Margin (px)"
+              },
+              "gap": {
+                "type": "number",
+                "title": "Gap (px)"
+              },
+              "themeId": {
+                "type": "string",
+                "title": "Theme ID"
+              },
+              "showGridLines": {
+                "type": "boolean",
+                "title": "Show Grid Lines"
+              },
+              "snapDivisor": {
+                "type": "number",
+                "title": "Snap Divisor"
+              }
+            }
+          },
+          "sections": {
+            "type": "array",
+            "title": "Sections",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title",
+                "col",
+                "row",
+                "colSpan",
+                "rowSpan"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "col": {
+                  "type": "number"
+                },
+                "row": {
+                  "type": "number"
+                },
+                "colSpan": {
+                  "type": "number"
+                },
+                "rowSpan": {
+                  "type": "number"
+                },
+                "color": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "frontMatter.data.files": [
+    {
+      "id": "themes",
+      "title": "Canvas Themes",
+      "file": "[[workspace]]/public/data/themes.json",
+      "fileType": "json",
+      "labelField": "name",
+      "schema": {
+        "title": "Theme",
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "bg",
+          "grid",
+          "sectionBg",
+          "sectionBorder",
+          "text",
+          "accent"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Theme ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "bg": {
+            "type": "string",
+            "title": "Background Color"
+          },
+          "grid": {
+            "type": "string",
+            "title": "Grid Line Color"
+          },
+          "sectionBg": {
+            "type": "string",
+            "title": "Section Background"
+          },
+          "sectionBorder": {
+            "type": "string",
+            "title": "Section Border"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text Color"
+          },
+          "accent": {
+            "type": "string",
+            "title": "Accent Color"
+          }
+        }
+      }
+    },
+    {
+      "id": "templates",
+      "title": "Layout Templates",
+      "file": "[[workspace]]/public/data/templates.json",
+      "fileType": "json",
+      "labelField": "name",
+      "type": "Template"
+    },
+    {
+      "id": "section-presets",
+      "title": "Section Style Presets",
+      "file": "[[workspace]]/public/data/section-presets.json",
+      "fileType": "json",
+      "labelField": "name",
+      "type": "SectionPreset"
+    },
+    {
+      "id": "seed-layout",
+      "title": "Seed Layout",
+      "file": "[[workspace]]/tp-wireframe-layout.json",
+      "fileType": "json",
+      "type": "WireframeLayout"
+    },
+    {
+      "id": "canvas-presets",
+      "title": "Canvas Size Presets",
+      "file": "[[workspace]]/public/data/canvas-presets.json",
+      "fileType": "json",
+      "labelField": "name",
+      "schema": {
+        "title": "Canvas Preset",
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "width",
+          "height",
+          "cols",
+          "rows",
+          "margin",
+          "gap"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Preset ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "width": {
+            "type": "number",
+            "title": "Width (px)"
+          },
+          "height": {
+            "type": "number",
+            "title": "Height (px)"
+          },
+          "cols": {
+            "type": "number",
+            "title": "Columns"
+          },
+          "rows": {
+            "type": "number",
+            "title": "Rows"
+          },
+          "margin": {
+            "type": "number",
+            "title": "Margin (px)"
+          },
+          "gap": {
+            "type": "number",
+            "title": "Gap (px)"
+          }
+        }
+      }
+    },
+    {
+      "id": "notion-colors",
+      "title": "Notion Color Palette",
+      "file": "[[workspace]]/public/data/notion-colors.json",
+      "fileType": "json",
+      "labelField": "name",
+      "schema": {
+        "title": "Notion Color",
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "hex"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Color ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "hex": {
+            "type": "string",
+            "title": "Hex Value"
+          }
+        }
+      }
+    },
+    {
+      "id": "icons",
+      "title": "Icon Registry",
+      "file": "[[workspace]]/public/data/icons.json",
+      "fileType": "json",
+      "labelField": "label",
+      "schema": {
+        "title": "Icon",
+        "type": "object",
+        "required": [
+          "id",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Icon ID (matches Lucide name)"
+          },
+          "label": {
+            "type": "string",
+            "title": "Display Label"
+          }
+        }
+      }
+    },
+    {
+      "id": "colors",
+      "title": "Color Palette (legacy)",
+      "file": "[[workspace]]/public/data/colors.json",
+      "fileType": "json",
+      "labelField": "name",
+      "schema": {
+        "title": "Color",
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "value"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Color ID"
+          },
+          "name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "value": {
+            "type": "string",
+            "title": "Hex Value"
+          }
+        }
+      }
     }
   ],
   "frontMatter.framework.id": "other",
@@ -60,6 +763,36 @@
     {
       "title": "src",
       "path": "[[workspace]]/src"
+    },
+    {
+      "title": "TouchPortal-WireframeDesigner",
+      "path": "[[workspace]]"
+    },
+    {
+      "path": "[[workspace]]/src/db",
+      "title": "db"
+    },
+    {
+      "path": "[[workspace]]/src/lib",
+      "title": "lib"
+    },
+    {
+      "path": "[[workspace]]/src/types",
+      "title": "types"
+    },
+    {
+      "path": "[[workspace]]/src/components",
+      "title": "components"
+    },
+    {
+      "path": "[[workspace]]/.frontmatter",
+      "title": ".frontmatter"
+    },
+    {
+      "path": "[[workspace]]/dist/data"
+    },
+    {
+      "path": "[[workspace]]/dist/assets"
     }
   ]
 }

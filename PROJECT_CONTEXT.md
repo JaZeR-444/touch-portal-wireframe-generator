@@ -1,4 +1,4 @@
-# Project Context — Touch Portal Wireframe Designer
+# Project Context — TP Zone Builder
 
 > This document defines the product's purpose, constraints, and design principles. It is the authoritative reference for "why" decisions are made. When in doubt about scope or direction, refer here first.
 

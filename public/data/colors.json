@@ -1,0 +1,12 @@
+[
+  { "id": "default", "name": "Default",  "value": "#37352f" },
+  { "id": "gray",    "name": "Gray",     "value": "#9b9a97" },
+  { "id": "brown",   "name": "Brown",    "value": "#64473a" },
+  { "id": "orange",  "name": "Orange",   "value": "#d9730d" },
+  { "id": "yellow",  "name": "Yellow",   "value": "#dfab01" },
+  { "id": "green",   "name": "Green",    "value": "#0f7b6c" },
+  { "id": "blue",    "name": "Blue",     "value": "#0b6e99" },
+  { "id": "purple",  "name": "Purple",   "value": "#6940a5" },
+  { "id": "pink",    "name": "Pink",     "value": "#ad1a72" },
+  { "id": "red",     "name": "Red",      "value": "#e03e3e" }
+]

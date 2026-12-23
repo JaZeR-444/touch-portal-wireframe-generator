@@ -1,0 +1,52 @@
+[
+  {
+    "id": "dark",
+    "name": "Dark (Default)",
+    "bg": "#121214",
+    "grid": "#232328",
+    "sectionBg": "#1c1c21",
+    "sectionBorder": "#3f3f46",
+    "text": "#ececec",
+    "accent": "#8b5cf6"
+  },
+  {
+    "id": "light",
+    "name": "Notion Light",
+    "bg": "#ffffff",
+    "grid": "#f0f0f0",
+    "sectionBg": "#f7f7f5",
+    "sectionBorder": "#e5e5e5",
+    "text": "#37352f",
+    "accent": "#2563eb"
+  },
+  {
+    "id": "blueprint",
+    "name": "Blueprint",
+    "bg": "#1e3a8a",
+    "grid": "#2563eb",
+    "sectionBg": "transparent",
+    "sectionBorder": "#60a5fa",
+    "text": "#ffffff",
+    "accent": "#93c5fd"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal Green",
+    "bg": "#0a0a0a",
+    "grid": "#0f2c0f",
+    "sectionBg": "#0d150d",
+    "sectionBorder": "#22c55e",
+    "text": "#22c55e",
+    "accent": "#22c55e"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight Navy",
+    "bg": "#0f172a",
+    "grid": "#1e293b",
+    "sectionBg": "#1e293b",
+    "sectionBorder": "#334155",
+    "text": "#f1f5f9",
+    "accent": "#38bdf8"
+  }
+]

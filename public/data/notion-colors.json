@@ -1,0 +1,12 @@
+[
+  { "id": "default", "name": "Default",  "hex": "#37352f" },
+  { "id": "gray",    "name": "Gray",     "hex": "#9b9a97" },
+  { "id": "brown",   "name": "Brown",    "hex": "#64473a" },
+  { "id": "orange",  "name": "Orange",   "hex": "#d9730d" },
+  { "id": "yellow",  "name": "Yellow",   "hex": "#dfab01" },
+  { "id": "green",   "name": "Green",    "hex": "#0f7b6c" },
+  { "id": "blue",    "name": "Blue",     "hex": "#0b6e99" },
+  { "id": "purple",  "name": "Purple",   "hex": "#6940a5" },
+  { "id": "pink",    "name": "Pink",     "hex": "#ad1a72" },
+  { "id": "red",     "name": "Red",      "hex": "#e03e3e" }
+]

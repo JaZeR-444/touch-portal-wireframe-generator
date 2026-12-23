@@ -1,4 +1,4 @@
-# Decisions — Touch Portal Wireframe Designer
+# Decisions — TP Zone Builder
 
 > This is the architectural decision log. Every significant technical or product choice is recorded here with context and rationale. Before proposing a change that contradicts any entry below, you must explicitly flag the conflict and propose an update to this file.
 

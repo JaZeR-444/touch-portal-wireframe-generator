@@ -1,4 +1,4 @@
-# INDEX — Touch Portal Wireframe Designer
+# INDEX — TP Zone Builder
 
 > **Complete map of every file in this project.** Update this file when adding, removing, or reorganizing files.
 
@@ -39,53 +39,62 @@
 
 ---
 
-## Planned: Source Folder Structure (Phase 1+)
+## Active Source Folder Structure (Phase 12 Complete)
 
-> These paths do not exist yet. They represent the target folder structure after Phase 1 scaffolding.
+The workspace has been structured with modular components, local SQLite persistence wrappers, schema validators, layout math engines, and JSON assets.
 
 ```
 src/
-├── main.jsx              # Vite entry point
-├── App.jsx               # Root application component
-├── components/
-│   ├── Canvas.jsx        # SVG canvas renderer
-│   ├── SectionBlock.jsx  # Individual section block component
-│   ├── GridOverlay.jsx   # Grid guide lines renderer
-│   ├── Toolbar.jsx       # Top toolbar (export, import, theme)
-│   ├── LeftSidebar.jsx   # Layers panel + template selector
-│   └── RightSidebar.jsx  # Section properties + global settings
-├── hooks/
-│   ├── useLayout.js      # Layout state management
-│   └── useExport.js      # Export logic (PNG, SVG, JSON)
-├── lib/
-│   ├── layoutSchema.js   # JSON schema / type definitions
-│   ├── themes.js         # Theme definitions (dark, light, blueprint)
-│   └── templates.js      # Built-in layout templates
-├── types/
-│   └── layout.ts         # TypeScript type definitions (Phase 2)
-└── styles/
-    └── index.css         # Global styles
+├── main.jsx              # Vite entry point [✅ Exists]
+├── App.jsx               # Root application component [✅ Exists]
+├── index.css             # Styling & Notion Colors theme setup [✅ Exists]
+├── components/           # UI Components [✅ Exists]
+│   ├── AlignmentToolbar.jsx       # Card alignment controls [✅ Exists]
+│   ├── Canvas.jsx                 # Grid/SVG canvas container [✅ Exists]
+│   ├── CanvasRulers.jsx           # Top and left canvas rulers [✅ Exists]
+│   ├── ConfirmDialog.jsx          # Reusable action confirmations [✅ Exists]
+│   ├── ContextMenu.jsx            # Canvas block context actions [✅ Exists]
+│   ├── ExportModal.jsx            # High-DPI PNG/SVG exporter dialog [✅ Exists]
+│   ├── GridOverlay.jsx            # Interactive grid lines overlay [✅ Exists]
+│   ├── ImportDropZone.jsx         # Layout file drag-and-drop handler [✅ Exists]
+│   ├── KeyboardShortcutsPanel.jsx # Hotkeys reference panel [✅ Exists]
+│   ├── MiniMapOverlay.jsx         # Small viewport navigator minimap [✅ Exists]
+│   ├── SafeZoneOverlay.jsx        # Device safety border overlays [✅ Exists]
+│   ├── SectionBlock.jsx           # Individual card renderer [✅ Exists]
+│   ├── SnappingGuides.jsx         # Purple snapping lines helper [✅ Exists]
+│   ├── StatusBar.jsx              # Bottom info/coordinate bar [✅ Exists]
+│   ├── TemplateGalleryModal.jsx   # Interactive layout template store [✅ Exists]
+│   └── ToastQueue.jsx             # Action notifications banner [✅ Exists]
+├── db/                   # Local database/persistence wrappers [✅ Exists]
+│   ├── sqlite-worker.js           # WASM SQLite worker thread [✅ Exists]
+│   ├── useLayoutLibrary.js        # React hook for layouts DB sync [✅ Exists]
+│   └── useSqlite.js               # SQLite connection provider hook [✅ Exists]
+├── lib/                  # Utilities, schemas, and configurations [✅ Exists]
+│   ├── IconEls.jsx                # Inline Lucide dynamic icons mapping [✅ Exists]
+│   ├── iconSet.js                 # Complete JSON registry of whitelisted icons [✅ Exists]
+│   ├── layoutMath.js              # Canonical grid sizing formulas [✅ Exists]
+│   ├── layoutSchema.js            # JSON validation rules for cards & configs [✅ Exists]
+│   ├── templates.js               # Custom layout preset details [✅ Exists]
+│   └── themes.js                  # Color palette theme blueprints [✅ Exists]
+└── types/                # Type contracts [✅ Exists]
+    └── layout.ts                  # TypeScript schema definitions [✅ Exists]
 ```
 
 ---
 
-## Planned: Public Folder (Phase 1+)
+## Active Public Assets Folder (Phase 12 Complete)
 
 ```
 public/
-├── favicon.ico
-└── tp-wireframe-layout.json   # Seed layout accessible at runtime
-```
-
----
-
-## Planned: Exports Folder (Phase 6+)
-
-```
-exports/
-├── touch-portal-wireframe.png   # Example PNG export output
-├── touch-portal-wireframe.svg   # Example SVG export output
-└── tp-wireframe-layout.json     # Example JSON layout export
+├── tp-wireframe-layout.json       # Main seed layout JSON [✅ Exists]
+└── data/                          # Data configuration schemas [✅ Exists]
+    ├── canvas-presets.json        # Layout presets (resolution, columns) [✅ Exists]
+    ├── colors.json                # Standard theme colors configuration [✅ Exists]
+    ├── icons.json                 # Icons dictionary mapping [✅ Exists]
+    ├── notion-colors.json         # Notion-inspired hex colors mapping [✅ Exists]
+    ├── section-presets.json       # Default card types configurations [✅ Exists]
+    ├── templates.json             # Bundle of starter templates [✅ Exists]
+    └── themes.json                # Themes definitions [✅ Exists]
 ```
 
 ---
@@ -103,6 +112,16 @@ exports/
 
 ---
 
+## Automation & Maintenance Scripts (Root)
+
+| File | Purpose | Status |
+|---|---|---|
+| `run-dev.bat` | Starts the Vite development server | ✅ Exists |
+| `install-dependencies.bat` | Installs project dependencies (npm install) | ✅ Exists |
+| `build-production.bat` | Creates a production-ready build in `dist/` | ✅ Exists |
+
+---
+
 ## File Status Key
 
 | Symbol | Meaning |
@@ -114,4 +133,4 @@ exports/
 
 ---
 
-*Last updated: 2026-05-17 · Phase 0 — Documentation Scaffold*
+*Last updated: 2026-05-22 · Phase 12 — Complete*
