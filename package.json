@@ -1,8 +1,8 @@
 {
-  "name": "touchportal-wireframe-designer",
+  "name": "tp-zone-builder",
   "private": true,
   "version": "0.1.0",
-  "description": "Browser-based wireframe background designer for Touch Portal layouts.",
+  "description": "Browser-based background organizer and layout builder for Touch Portal.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@sqlite.org/sqlite-wasm": "3.45.1-build1",
+    "jszip": "^3.10.1",
     "lucide-react": "^0.474.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

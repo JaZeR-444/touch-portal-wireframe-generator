@@ -1,8 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Global resets */
+/* Global resets & scrollbars */
 *,
 *::before,
 *::after {
@@ -16,4 +18,204 @@ body,
 #root {
   height: 100%;
   overflow: hidden;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #0b0c10;
 }
+
+/* Premium typography mappings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+:root {
+  /* Notion Light Colors */
+  --notion-default: #37352f;
+  --notion-gray: #9b9a97;
+  --notion-brown: #64473a;
+  --notion-orange: #d9730d;
+  --notion-yellow: #dfab01;
+  --notion-green: #0f7b6c;
+  --notion-blue: #0b6e99;
+  --notion-purple: #6940a5;
+  --notion-pink: #ad1a72;
+  --notion-red: #e03e3e;
+
+  --notion-default-bg: #ffffff;
+  --notion-gray-bg: #f1f1ef;
+  --notion-brown-bg: #f4eeee;
+  --notion-orange-bg: #fbf3db;
+  --notion-yellow-bg: #fff9e6;
+  --notion-green-bg: #edf3ec;
+  --notion-blue-bg: #e7f3f8;
+  --notion-purple-bg: #f4f0f7;
+  --notion-pink-bg: #f9f0f8;
+  --notion-red-bg: #fbe4e4;
+}
+
+.notion-default { color: var(--notion-default); }
+.notion-gray { color: var(--notion-gray); }
+.notion-brown { color: var(--notion-brown); }
+.notion-orange { color: var(--notion-orange); }
+.notion-yellow { color: var(--notion-yellow); }
+.notion-green { color: var(--notion-green); }
+.notion-blue { color: var(--notion-blue); }
+.notion-purple { color: var(--notion-purple); }
+.notion-pink { color: var(--notion-pink); }
+.notion-red { color: var(--notion-red); }
+
+.notion-default-bg { background-color: var(--notion-default-bg); }
+.notion-gray-bg { background-color: var(--notion-gray-bg); }
+.notion-brown-bg { background-color: var(--notion-brown-bg); }
+.notion-orange-bg { background-color: var(--notion-orange-bg); }
+.notion-yellow-bg { background-color: var(--notion-yellow-bg); }
+.notion-green-bg { background-color: var(--notion-green-bg); }
+.notion-blue-bg { background-color: var(--notion-blue-bg); }
+.notion-purple-bg { background-color: var(--notion-purple-bg); }
+.notion-pink-bg { background-color: var(--notion-pink-bg); }
+.notion-red-bg { background-color: var(--notion-red-bg); }
+
+/* Premium Design Styling utilities */
+.glass-panel {
+  background: rgba(15, 16, 22, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-dark {
+  background: rgba(8, 8, 12, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.mesh-gradient-bg {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(99, 102, 241, 0.12) 0px, transparent 45%),
+    radial-gradient(at 85% 10%, rgba(236, 72, 153, 0.09) 0px, transparent 45%),
+    radial-gradient(at 50% 85%, rgba(168, 85, 247, 0.12) 0px, transparent 45%),
+    radial-gradient(at 80% 85%, rgba(59, 130, 246, 0.09) 0px, transparent 45%);
+  background-size: 200% 200%;
+  animation: mesh-flow 35s ease infinite alternate;
+}
+
+@keyframes mesh-flow {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+/* Beautiful Custom Input Styles */
+.premium-input,
+.glass-panel input[type="text"],
+.glass-panel input[type="number"],
+.glass-panel input:not([type="color"]):not([type="range"]):not([type="file"]):not([type="checkbox"]) {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8125rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+.premium-input:focus,
+.glass-panel input[type="text"]:focus,
+.glass-panel input[type="number"]:focus,
+.glass-panel input:not([type="color"]):not([type="range"]):not([type="file"]):not([type="checkbox"]):focus {
+  border-color: rgba(139, 92, 246, 0.5);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.15);
+}
+
+.premium-select,
+.glass-panel select {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8125rem;
+  transition: all 0.2s ease;
+  outline: none;
+  cursor: pointer;
+}
+.premium-select:focus,
+.glass-panel select:focus {
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.15);
+}
+.premium-select option,
+.glass-panel select option {
+  background: #121216;
+  color: #fff;
+}
+
+/* Slider Custom Styling */
+.premium-range,
+.glass-panel input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  outline: none;
+  margin: 8px 0;
+}
+.premium-range::-webkit-slider-thumb,
+.glass-panel input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #8b5cf6;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+.premium-range::-webkit-slider-thumb:hover,
+.glass-panel input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+/* SVG Canvas Resize Handles hover animation */
+.resize-handle {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.resize-handle:hover {
+  transform: scale(1.35);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+}
+
+

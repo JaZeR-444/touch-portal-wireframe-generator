@@ -1,0 +1,74 @@
+[
+  {
+    "id": "default-card",
+    "name": "Default Card",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": null,
+    "icon": null
+  },
+  {
+    "id": "sharp",
+    "name": "Sharp",
+    "cornerRadius": 0,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": null,
+    "icon": null
+  },
+  {
+    "id": "pill",
+    "name": "Pill",
+    "cornerRadius": 24,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": null,
+    "icon": null
+  },
+  {
+    "id": "dark-fill",
+    "name": "Dark Fill",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.42,
+    "fillColor": "#111113",
+    "color": null,
+    "icon": null
+  },
+  {
+    "id": "heavy-scrim",
+    "name": "Heavy Scrim",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.72,
+    "fillColor": null,
+    "color": null,
+    "icon": null
+  },
+  {
+    "id": "accent-purple",
+    "name": "Accent Purple",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": "#8b5cf6",
+    "icon": null
+  },
+  {
+    "id": "accent-blue",
+    "name": "Accent Blue",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": "#3b82f6",
+    "icon": null
+  },
+  {
+    "id": "accent-red",
+    "name": "Accent Red",
+    "cornerRadius": 12,
+    "scrimOpacity": 0.42,
+    "fillColor": null,
+    "color": "#ef4444",
+    "icon": null
+  }
+]

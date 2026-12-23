@@ -1,0 +1,135 @@
+[
+  {
+    "id": "notion-command-center",
+    "name": "Notion Command Center",
+    "description": "15-section PARA-based command center. 1920×1080 canvas, 15×7 grid.",
+    "tags": ["notion", "productivity", "full-hd"],
+    "config": {
+      "width": 1920, "height": 1080,
+      "cols": 15, "rows": 7,
+      "margin": 32, "gap": 16,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "1",  "title": "Capture Inbox", "col": 0,  "row": 0, "colSpan": 3, "rowSpan": 2, "color": "#6940a5" },
+      { "id": "2",  "title": "Today",         "col": 3,  "row": 0, "colSpan": 4, "rowSpan": 2, "color": "#0b6e99" },
+      { "id": "3",  "title": "Tasks",          "col": 7,  "row": 0, "colSpan": 3, "rowSpan": 2, "color": "#0f7b6c" },
+      { "id": "4",  "title": "Projects",       "col": 10, "row": 0, "colSpan": 3, "rowSpan": 2, "color": "#0b6e99" },
+      { "id": "5",  "title": "Areas",          "col": 13, "row": 0, "colSpan": 2, "rowSpan": 2, "color": "#d9730d" },
+      { "id": "6",  "title": "Resources",      "col": 0,  "row": 2, "colSpan": 4, "rowSpan": 2, "color": "#0f7b6c" },
+      { "id": "7",  "title": "Databases",      "col": 4,  "row": 2, "colSpan": 7, "rowSpan": 2, "color": "#6940a5" },
+      { "id": "8",  "title": "Templates",      "col": 11, "row": 2, "colSpan": 4, "rowSpan": 2, "color": "#dfab01" },
+      { "id": "9",  "title": "Meetings",       "col": 0,  "row": 4, "colSpan": 4, "rowSpan": 2, "color": "#e03e3e" },
+      { "id": "10", "title": "Content",        "col": 4,  "row": 4, "colSpan": 4, "rowSpan": 2, "color": "#0b6e99" },
+      { "id": "11", "title": "AI Tools",       "col": 8,  "row": 4, "colSpan": 3, "rowSpan": 2, "color": "#ad1a72" },
+      { "id": "12", "title": "Automations",    "col": 11, "row": 4, "colSpan": 4, "rowSpan": 2, "color": "#0b6e99" },
+      { "id": "13", "title": "Archive",        "col": 0,  "row": 6, "colSpan": 4, "rowSpan": 1, "color": "#9b9a97" },
+      { "id": "14", "title": "Admin",          "col": 4,  "row": 6, "colSpan": 4, "rowSpan": 1, "color": "#e03e3e" },
+      { "id": "15", "title": "Search",         "col": 8,  "row": 6, "colSpan": 7, "rowSpan": 1, "color": "#0b6e99" }
+    ]
+  },
+  {
+    "id": "blank-15x7",
+    "name": "Blank 15×7 Grid",
+    "description": "Empty full-HD canvas ready for custom layout planning.",
+    "tags": ["blank", "full-hd"],
+    "config": {
+      "width": 1920, "height": 1080,
+      "cols": 15, "rows": 7,
+      "margin": 32, "gap": 16,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": []
+  },
+  {
+    "id": "stream-deck-compact",
+    "name": "Stream Deck Compact (5×3)",
+    "description": "Compact 800×480 layout for Stream Deck-style panels.",
+    "tags": ["stream-deck", "compact"],
+    "config": {
+      "width": 800, "height": 480,
+      "cols": 5, "rows": 3,
+      "margin": 16, "gap": 12,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "s1", "title": "Audio",  "col": 0, "row": 0, "colSpan": 2, "rowSpan": 1, "color": "#8b5cf6" },
+      { "id": "s2", "title": "Scenes", "col": 2, "row": 0, "colSpan": 3, "rowSpan": 1, "color": "#3b82f6" }
+    ]
+  },
+  {
+    "id": "notion-power-triggers",
+    "name": "Notion Native Power-Triggers (5×4)",
+    "description": "Notion keyboard-shortcut trigger panel at 1280×1024.",
+    "tags": ["notion", "shortcuts", "sxga"],
+    "config": {
+      "width": 1280, "height": 1024,
+      "cols": 5, "rows": 4,
+      "margin": 24, "gap": 12,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "nav-stack",       "title": "QUICK NAV",       "col": 0, "row": 0, "colSpan": 2, "rowSpan": 2, "color": "#8b5cf6" },
+      { "id": "global-actions",  "title": "GLOBAL ACTIONS",  "col": 2, "row": 0, "colSpan": 3, "rowSpan": 2, "color": "#3b82f6" },
+      { "id": "text-formatting", "title": "FORMATTING",      "col": 0, "row": 2, "colSpan": 3, "rowSpan": 2, "color": "#0ea5e9" },
+      { "id": "system-nav",      "title": "SYSTEM",          "col": 3, "row": 2, "colSpan": 2, "rowSpan": 2, "color": "#64748b" }
+    ]
+  },
+  {
+    "id": "notion-os-master",
+    "name": "Notion OS & Apps Master (15×7)",
+    "description": "Full Notion OS layout with mail, calendar, and workspace sections.",
+    "tags": ["notion", "full-hd", "master"],
+    "config": {
+      "width": 1920, "height": 1080,
+      "cols": 15, "rows": 7,
+      "margin": 32, "gap": 16,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "nav-history",        "title": "NAV & HISTORY",           "col": 0,  "row": 0, "colSpan": 3,  "rowSpan": 2, "color": "#8b5cf6" },
+      { "id": "quick-capture",      "title": "QUICK CAPTURE",           "col": 3,  "row": 0, "colSpan": 4,  "rowSpan": 2, "color": "#3b82f6" },
+      { "id": "mail-ops",           "title": "MAIL OPS",                "col": 7,  "row": 0, "colSpan": 4,  "rowSpan": 2, "color": "#ef4444" },
+      { "id": "calendar-ops",       "title": "CALENDAR OPS",            "col": 11, "row": 0, "colSpan": 4,  "rowSpan": 2, "color": "#10b981" },
+      { "id": "formatting-blocks",  "title": "BLOCKS & FORMATTING",     "col": 0,  "row": 2, "colSpan": 7,  "rowSpan": 3, "color": "#0ea5e9" },
+      { "id": "workspace-views",    "title": "WORKSPACE VIEWS",         "col": 7,  "row": 2, "colSpan": 8,  "rowSpan": 3, "color": "#f59e0b" },
+      { "id": "admin-search",       "title": "ADMIN & GLOBAL SEARCH",   "col": 0,  "row": 5, "colSpan": 15, "rowSpan": 2, "color": "#64748b" }
+    ]
+  },
+  {
+    "id": "adobe-master",
+    "name": "Adobe Master (5×4)",
+    "description": "Creative suite macro panel with tools, layers, canvas, and timeline zones.",
+    "tags": ["adobe", "creative", "sxga"],
+    "config": {
+      "width": 1280, "height": 1024,
+      "cols": 5, "rows": 4,
+      "margin": 24, "gap": 12,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "adobe-tools",    "title": "TOOLS",      "col": 0, "row": 0, "colSpan": 1, "rowSpan": 4, "color": "#0ea5e9" },
+      { "id": "adobe-layers",   "title": "LAYERS",     "col": 4, "row": 0, "colSpan": 1, "rowSpan": 3, "color": "#8b5cf6" },
+      { "id": "adobe-canvas",   "title": "CANVAS OPS", "col": 1, "row": 0, "colSpan": 3, "rowSpan": 3, "color": "#3b82f6" },
+      { "id": "adobe-timeline", "title": "TIMELINE",   "col": 1, "row": 3, "colSpan": 4, "rowSpan": 1, "color": "#10b981" }
+    ]
+  },
+  {
+    "id": "audio-workstation",
+    "name": "Audio Workstation (15×7)",
+    "description": "DAW macro panel with transport, mixer, FX rack, and playlist zones.",
+    "tags": ["audio", "daw", "full-hd"],
+    "config": {
+      "width": 1920, "height": 1080,
+      "cols": 15, "rows": 7,
+      "margin": 32, "gap": 16,
+      "themeId": "dark", "showGridLines": true, "snapDivisor": 1
+    },
+    "sections": [
+      { "id": "audio-transport", "title": "TRANSPORT",         "col": 0, "row": 0, "colSpan": 15, "rowSpan": 1, "color": "#ef4444" },
+      { "id": "audio-mixer",     "title": "MIXER",             "col": 0, "row": 1, "colSpan": 10, "rowSpan": 4, "color": "#3b82f6" },
+      { "id": "audio-fx",        "title": "FX RACK",           "col": 10, "row": 1, "colSpan": 5, "rowSpan": 4, "color": "#8b5cf6" },
+      { "id": "audio-playlist",  "title": "PLAYLIST / ARRANGE","col": 0,  "row": 5, "colSpan": 15, "rowSpan": 2, "color": "#10b981" }
+    ]
+  }
+]
